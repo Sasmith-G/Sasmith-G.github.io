@@ -13,6 +13,14 @@ export type Certification = {
 
 export const certifications: Certification[] = [
   {
+    title: "MCP: Advanced Topics",
+    issuer: "Claude Academy",
+    category: "AI & Machine Learning",
+    tags: ["Sampling", "Notifications", "Transports"],
+    logo: "/certifications/claude.png",
+    url: "/certificates/claude-academy-mcp-advanced-topics.pdf",
+  },
+  {
     title: "GEN AI Using IBM Watsonx",
     issuer: "IBM",
     category: "AI & Machine Learning",
